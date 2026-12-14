@@ -1,0 +1,8 @@
+{
+  "tokenizer": "simplescaling/s1-32B",
+  "revision": "569f1b8dc020ebf57c9996462f3b58b1eb8aec8f",
+  "definition": "Retokenized recorded response; thinking is text before last answer delimiter and includes injected Wait text and formatting tokens. This is a serialized-length cost proxy, not FLOPs or energy.",
+  "absent_answer_section": "All recorded text counted as thinking; no answer section.",
+  "missing_response_cost": "No response-length row for the failed case; failed generation work remains in raw engine events and allocation logs.",
+  "records": 3273
+}

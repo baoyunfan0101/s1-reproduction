@@ -1,0 +1,4 @@
+condition,n,author_correct,local_correct,correctness_agreement,exact_text_agreement,extracted_answer_agreement
+B0,30,15,15,30,30,30
+W2,30,16,16,30,29,30
+W4,30,17,17,30,29,30

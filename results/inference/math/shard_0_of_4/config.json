@@ -1,0 +1,21 @@
+{
+  "model": "${RUNTIME}/model",
+  "dtype": "float32",
+  "tensor_parallel_size": 4,
+  "max_model_len": 32768,
+  "max_gen_toks": 32768,
+  "batch_size": "auto",
+  "outer_chunk_size": 4,
+  "seed": 1234,
+  "enforce_eager": true,
+  "gpu_memory_utilization": 0.93,
+  "scoring": "separate pinned math-verify grader; no external API grader",
+  "stage": "math",
+  "source_pins": {
+    "model_id": "simplescaling/s1-32B",
+    "model_revision": "569f1b8dc020ebf57c9996462f3b58b1eb8aec8f",
+    "upstream_commit": "77272c6e925d610257a50b520bad15330b513389"
+  },
+  "shard_index": 0,
+  "shard_count": 4
+}

@@ -1,0 +1,155 @@
+{
+  "model_id": "simplescaling/s1-32B",
+  "model_revision": "569f1b8dc020ebf57c9996462f3b58b1eb8aec8f",
+  "upstream_commit": "77272c6e925d610257a50b520bad15330b513389",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 1653
+    },
+    {
+      "name": "config.json",
+      "bytes": 830
+    },
+    {
+      "name": "generation_config.json",
+      "bytes": 243
+    },
+    {
+      "name": "merges.txt",
+      "bytes": 1671839
+    },
+    {
+      "name": "model-00001-of-00029.safetensors",
+      "bytes": 4498420872
+    },
+    {
+      "name": "model-00002-of-00029.safetensors",
+      "bytes": 4718804768
+    },
+    {
+      "name": "model-00003-of-00029.safetensors",
+      "bytes": 4467075880
+    },
+    {
+      "name": "model-00004-of-00029.safetensors",
+      "bytes": 4467075880
+    },
+    {
+      "name": "model-00005-of-00029.safetensors",
+      "bytes": 4718804760
+    },
+    {
+      "name": "model-00006-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00007-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00008-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00009-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00010-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00011-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00012-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00013-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00014-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00015-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00016-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00017-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00018-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00019-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00020-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00021-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00022-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00023-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00024-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00025-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00026-of-00029.safetensors",
+      "bytes": 4718804800
+    },
+    {
+      "name": "model-00027-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00028-of-00029.safetensors",
+      "bytes": 4467075904
+    },
+    {
+      "name": "model-00029-of-00029.safetensors",
+      "bytes": 3680563768
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 63249
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 7031645
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 7305
+    },
+    {
+      "name": "vocab.json",
+      "bytes": 2776833
+    }
+  ]
+}

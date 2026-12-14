@@ -1,0 +1,43 @@
+for i in range(thinking_n_ignore):
+    outputs_tmp = self.model.generate(
+        prompt_token_ids=requests_tmp,
+        sampling_params=sampling_params,
+        use_tqdm=True if self.batch_size == "auto" else False,
+    )
+    indices_new = []
+    requests_tmp_new = []
+    for j, o in enumerate(outputs_tmp):
+        idx = indices[j]
+        assert len(o.outputs) == 1
+        cont = list(o.outputs[0].token_ids)
+        # Final; do not generate further
+        if (o.outputs[0].finish_reason == "length") or (i == thinking_n_ignore - 1):
+            if outputs_thinking[idx] is not None:
+                outputs_thinking[idx].outputs[0].text += o.outputs[0].text
+                outputs_thinking[idx].outputs[0].token_ids += cont
+                outputs_thinking[idx].outputs[0].finish_reason = o.outputs[0].finish_reason
+            else:
+                outputs_thinking[idx] = o
+                outputs_thinking[idx].outputs[0].token_ids = cont
+                outputs_thinking[idx].outputs[0].finish_reason = o.outputs[0].finish_reason
+        else:
+            # When using `stop`, the stop text will not be in the text, but still in the token_ids so remove it
+            for toks in until_thinking_tok:
+                if cont[-len(toks):] == toks:
+                    cont = cont[:-len(toks)]
+
+            if thinking_n_ignore_str is not None:
+                cont += thinking_n_ignore_str_tok
+                o.outputs[0].text += thinking_n_ignore_str
+
+            if outputs_thinking[idx] is not None:
+                outputs_thinking[idx].outputs[0].text += o.outputs[0].text
+                outputs_thinking[idx].outputs[0].token_ids += cont
+            else:
+                outputs_thinking[idx] = o
+                outputs_thinking[idx].outputs[0].token_ids = cont
+
+            requests_tmp_new.append(requests_tmp[j] + cont)
+            indices_new.append(idx)
+    requests_tmp = requests_tmp_new
+    indices = indices_new

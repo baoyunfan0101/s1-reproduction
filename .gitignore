@@ -1,0 +1,33 @@
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.venv/
+runtime/
+tmp/
+vendor/
+logs/
+*.part
+data/public/B0/
+data/public/W2/
+data/public/W4/
+data/additional_math/sources/
+data/additional_math/eligible.jsonl
+
+# Local-only material and generated caches
+knowledge_base/
+presentation/
+operations/
+*.pptx
+*.mp4
+*.pid
+*.log
+
+# Per-machine workflow settings and editor files
+.ai/
+.vscode/
+.idea/
+
+# Python distribution build products
+build/
+dist/

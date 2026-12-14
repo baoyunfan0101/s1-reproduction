@@ -1,0 +1,6 @@
+{
+  "quantitative_scope": "All 43 discordant paired comparisons across the six comparisons; 27 unique questions.",
+  "detailed_reading": "Both AIME repair questions, one MATH repair and one MATH regression, and the first GPQA regression by stable doc_id. Examples show arithmetic correction, strategy change, invalid revision and prompt ambiguity.",
+  "not_blinded": true,
+  "interpretation_scope": "Qualitative reading of recorded outputs, not an internal causal mechanism."
+}

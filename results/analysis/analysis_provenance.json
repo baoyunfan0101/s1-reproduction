@@ -1,0 +1,39 @@
+{
+  "completed_at_utc": "2026-12-11T18:51:42.665026+00:00",
+  "scope": [
+    "Study 1: published paired effects and qualitative cases",
+    "Study 2: AIME24 reproduction and compute comparison",
+    "Study 3: fixed additional MATH evaluation"
+  ],
+  "jobs": {
+    "cpu_math_grading": 3223921,
+    "cpu_token_counting": 3224028
+  },
+  "gpu_inference_rerun": false,
+  "new_model_generation": false,
+  "raw_inference_files_modified": false,
+  "local_analysis_environment": {
+    "python": "3.13 (macOS base environment)",
+    "tests": "25 passed"
+  },
+  "remote_grader_environment": "Python 3.11.5 Linux; pinned packages recorded in study3/scoring_provenance.json",
+  "token_counting": "Original pinned Transformers inference environment; tokenizer-only CPU job",
+  "raw_input_hashes": [
+    {
+      "file": "results/inference/math/shard_0_of_4/predictions.jsonl",
+      "sha256": "fc8f344ef68bffd89a9b7ba822a2fdd4984570b78d5e04924db2cd7926255f83"
+    },
+    {
+      "file": "results/inference/math/shard_1_of_4/predictions.jsonl",
+      "sha256": "bcbce33abc434790886bad05980bddbc35b3d5731399ec8ffa831a377b9df89a"
+    },
+    {
+      "file": "results/inference/math/shard_2_of_4/predictions.jsonl",
+      "sha256": "7360be389ca7f07c2751f83c692fbce5f48ce53fcca462efd1db7c93a0066381"
+    },
+    {
+      "file": "results/inference/math/shard_3_of_4/predictions.jsonl",
+      "sha256": "c7691c2e2d6c304de7bf64a20beab7b2faee32207abbb77babd57d4668ab4161"
+    }
+  ]
+}

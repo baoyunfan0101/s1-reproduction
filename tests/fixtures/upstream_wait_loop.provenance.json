@@ -1,0 +1,9 @@
+{
+  "repository": "simplescaling/s1",
+  "commit": "77272c6e925d610257a50b520bad15330b513389",
+  "file": "eval/lm-evaluation-harness/lm_eval/models/vllm_causallms.py",
+  "adapter_sha256": "97d563d253f010dff3928456cd5b4f0bf8e5b521088b034d8920ebe458fdde98",
+  "start_line": 338,
+  "end_line": 380,
+  "excerpt_sha256": "f3484b0a608423d5ea340248f497d4c016853b795668b7d46cbfdb1b58caa159"
+}

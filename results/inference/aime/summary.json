@@ -1,0 +1,73 @@
+{
+  "status": "reviewed_scores_unchanged",
+  "conditions": {
+    "0": {
+      "n": 30,
+      "correct": 15,
+      "manual_review_flags": 1
+    },
+    "2": {
+      "n": 30,
+      "correct": 16,
+      "manual_review_flags": 0
+    },
+    "4": {
+      "n": 30,
+      "correct": 17,
+      "manual_review_flags": 1
+    }
+  },
+  "comparisons": [
+    {
+      "waits": 2,
+      "n": 30,
+      "baseline_correct": 15,
+      "treatment_correct": 16,
+      "baseline_accuracy": 0.5,
+      "treatment_accuracy": 0.5333333333333333,
+      "repairs": 1,
+      "regressions": 0,
+      "delta_pp": 3.3333333333333335,
+      "ci95_pp": [
+        0.0,
+        10.0
+      ],
+      "mcnemar_p": 1.0,
+      "leave_one_out_pp": [
+        0.0,
+        3.4482758620689653
+      ]
+    },
+    {
+      "waits": 4,
+      "n": 30,
+      "baseline_correct": 15,
+      "treatment_correct": 17,
+      "baseline_accuracy": 0.5,
+      "treatment_accuracy": 0.5666666666666667,
+      "repairs": 2,
+      "regressions": 0,
+      "delta_pp": 6.666666666666667,
+      "ci95_pp": [
+        0.0,
+        16.666666666666664
+      ],
+      "mcnemar_p": 0.5,
+      "leave_one_out_pp": [
+        3.4482758620689653,
+        6.896551724137931
+      ]
+    }
+  ],
+  "reviewed_flags": 2,
+  "manual_review": [
+    {
+      "id": 85,
+      "waits": 0
+    },
+    {
+      "id": 76,
+      "waits": 4
+    }
+  ]
+}

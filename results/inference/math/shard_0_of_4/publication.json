@@ -1,0 +1,37 @@
+{
+  "source_configuration_hash": "0f4f01c9c409b4e1add9627e0edace3528a02c9196296c07af07d6397093a1d6",
+  "published_configuration_hash": "c7d3ef30b04fbcd884d9cd369d351fce1d9631ef715be70d9e7750c4f32e57ee",
+  "configuration_transform": {
+    "model": "absolute runtime path replaced by ${RUNTIME}/model"
+  },
+  "raw_outputs_modified": false,
+  "records": 250,
+  "status": "complete",
+  "files": [
+    {
+      "file": "completed.json",
+      "sha256": "fe4d54405156bf040efd549eafd0d86dd2ddb6f5be6628c1db652559c793958b",
+      "bytes": 130
+    },
+    {
+      "file": "engine_events.jsonl",
+      "sha256": "985f5e3bb7e5b4acba55104b71215f29077a71f4bdc8eac7ea59756051fd3181",
+      "bytes": 10387317
+    },
+    {
+      "file": "environment.json",
+      "sha256": "6bfb4f3d132a332278d85cac9d891c3b65bfbd793129c1251277e83623cef287",
+      "bytes": 309
+    },
+    {
+      "file": "gpu_usage_3175747.csv",
+      "sha256": "57bad2af6bfd68a1baf235d884ed4da9948c31b1381f283d8709d627866b2fbc",
+      "bytes": 338634
+    },
+    {
+      "file": "predictions.jsonl",
+      "sha256": "fc8f344ef68bffd89a9b7ba822a2fdd4984570b78d5e04924db2cd7926255f83",
+      "bytes": 3651895
+    }
+  ]
+}

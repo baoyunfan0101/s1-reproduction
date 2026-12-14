@@ -1,0 +1,102 @@
+{
+  "repository": "simplescaling/results",
+  "revision": "91f0c2b0555f44a613c127da71defe781c63048c",
+  "files": [
+    {
+      "condition": "B0",
+      "task": "config",
+      "source_path": "nottc/qfq__1k_qr_bt_dm_po/results_2025-01-20T18-02-29.481982.json",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/nottc/qfq__1k_qr_bt_dm_po/results_2025-01-20T18-02-29.481982.json",
+      "local_path": "data/public/B0/config.json",
+      "sha256": "bc4c5ad202a3f169cd6207b28d907969a8de9df61d75c91048720a74264ed7f3"
+    },
+    {
+      "condition": "B0",
+      "task": "aime24",
+      "source_path": "nottc/qfq__1k_qr_bt_dm_po/samples_aime24_nofigures_2025-01-20T18-02-29.481982.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/nottc/qfq__1k_qr_bt_dm_po/samples_aime24_nofigures_2025-01-20T18-02-29.481982.jsonl",
+      "local_path": "data/public/B0/aime24.jsonl",
+      "sha256": "a2c94461463251a05710f7011c52cb0e38790bf942a7c08bac8c726b2906b200"
+    },
+    {
+      "condition": "B0",
+      "task": "math500",
+      "source_path": "nottc/qfq__1k_qr_bt_dm_po/samples_openai_math_2025-01-20T18-02-29.481982.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/nottc/qfq__1k_qr_bt_dm_po/samples_openai_math_2025-01-20T18-02-29.481982.jsonl",
+      "local_path": "data/public/B0/math500.jsonl",
+      "sha256": "ad357d0589aceaf0bcbdb52cee1031fac81d5c5c276d183b02a04323ab7a23cc"
+    },
+    {
+      "condition": "B0",
+      "task": "gpqa",
+      "source_path": "nottc/qfq__1k_qr_bt_dm_po/samples_gpqa_diamond_openai_2025-01-20T18-02-29.481982.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/nottc/qfq__1k_qr_bt_dm_po/samples_gpqa_diamond_openai_2025-01-20T18-02-29.481982.jsonl",
+      "local_path": "data/public/B0/gpqa.jsonl",
+      "sha256": "e8d30af73712adf5b77fa0d34710029d3204c79a64188ded7fcc71d1f53be1e5"
+    },
+    {
+      "condition": "W2",
+      "task": "config",
+      "source_path": "forcingignore2wait/qfq__1k_qr_bt_dm_po/results_2025-01-20T06-17-07.783893.json",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore2wait/qfq__1k_qr_bt_dm_po/results_2025-01-20T06-17-07.783893.json",
+      "local_path": "data/public/W2/config.json",
+      "sha256": "28d3094ce55fac8c68d234e79769eb8b1d0ee1f625b3db38a294b268c389e509"
+    },
+    {
+      "condition": "W2",
+      "task": "aime24",
+      "source_path": "forcingignore2wait/qfq__1k_qr_bt_dm_po/samples_aime24_nofigures_2025-01-20T06-17-07.783893.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore2wait/qfq__1k_qr_bt_dm_po/samples_aime24_nofigures_2025-01-20T06-17-07.783893.jsonl",
+      "local_path": "data/public/W2/aime24.jsonl",
+      "sha256": "d6d0cf52ba22b8697f1f44dac20ee2c90caf34f738c323a31f09573ca2cdd547"
+    },
+    {
+      "condition": "W2",
+      "task": "math500",
+      "source_path": "forcingignore2wait/qfq__1k_qr_bt_dm_po/samples_openai_math_2025-01-20T06-17-07.783893.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore2wait/qfq__1k_qr_bt_dm_po/samples_openai_math_2025-01-20T06-17-07.783893.jsonl",
+      "local_path": "data/public/W2/math500.jsonl",
+      "sha256": "d55620d160c7a9f72a181e680419c8fc1ad31c61bf9af9172835e148d3e38217"
+    },
+    {
+      "condition": "W2",
+      "task": "gpqa",
+      "source_path": "forcingignore2wait/qfq__1k_qr_bt_dm_po/samples_gpqa_diamond_openai_2025-01-20T06-17-07.783893.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore2wait/qfq__1k_qr_bt_dm_po/samples_gpqa_diamond_openai_2025-01-20T06-17-07.783893.jsonl",
+      "local_path": "data/public/W2/gpqa.jsonl",
+      "sha256": "48cb28f527a01fd05633d5418cb4be470e71e30999e4946ecef517b3bd01d260"
+    },
+    {
+      "condition": "W4",
+      "task": "config",
+      "source_path": "forcingignore4wait/qfq__1k_qr_bt_dm_po/results_2025-01-20T11-30-06.032968.json",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore4wait/qfq__1k_qr_bt_dm_po/results_2025-01-20T11-30-06.032968.json",
+      "local_path": "data/public/W4/config.json",
+      "sha256": "15fd82dfad0e669215187bcf09e214406f6844dbe118f5282c330a1b1faba86a"
+    },
+    {
+      "condition": "W4",
+      "task": "aime24",
+      "source_path": "forcingignore4wait/qfq__1k_qr_bt_dm_po/samples_aime24_nofigures_2025-01-20T11-30-06.032968.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore4wait/qfq__1k_qr_bt_dm_po/samples_aime24_nofigures_2025-01-20T11-30-06.032968.jsonl",
+      "local_path": "data/public/W4/aime24.jsonl",
+      "sha256": "fd5f58d2583e5e177fbe72d32a8689ca44584787544003855d723a5628507576"
+    },
+    {
+      "condition": "W4",
+      "task": "math500",
+      "source_path": "forcingignore4wait/qfq__1k_qr_bt_dm_po/samples_openai_math_2025-01-20T11-30-06.032968.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore4wait/qfq__1k_qr_bt_dm_po/samples_openai_math_2025-01-20T11-30-06.032968.jsonl",
+      "local_path": "data/public/W4/math500.jsonl",
+      "sha256": "cf07f28eb85a9ef7f2fc71e71e976c83a3dfa4d2735f8cbb6fd737b3ad59d9b9"
+    },
+    {
+      "condition": "W4",
+      "task": "gpqa",
+      "source_path": "forcingignore4wait/qfq__1k_qr_bt_dm_po/samples_gpqa_diamond_openai_2025-01-20T11-30-06.032968.jsonl",
+      "url": "https://huggingface.co/datasets/simplescaling/results/resolve/91f0c2b0555f44a613c127da71defe781c63048c/forcingignore4wait/qfq__1k_qr_bt_dm_po/samples_gpqa_diamond_openai_2025-01-20T11-30-06.032968.jsonl",
+      "local_path": "data/public/W4/gpqa.jsonl",
+      "sha256": "a35587bc9a08623963b6748c2f8fb7133a27d0fb894746f95feedf4eb7208c8d"
+    }
+  ]
+}

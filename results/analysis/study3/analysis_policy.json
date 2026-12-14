@@ -1,0 +1,13 @@
+{
+  "n": 500,
+  "baseline": "B0",
+  "primary_treatment": "W4",
+  "technical_failure_score": 0,
+  "known_failure": [
+    "precalculus:test:339",
+    4
+  ],
+  "primary_score": "Automatic Math-Verify followed by documented manual review of all eight missing-answer extraction flags and a contextual unit error identified while checking all 36 initial both-wrong pairs.",
+  "format_review": "Accept an explicit unboxed final answer or a complete boxed answer preceding a truncated repetition. Apply to both conditions; do not select a target-matching intermediate value. An omitted percent sign is accepted only where the question and response explicitly identify a percent-score sum.",
+  "automatic_scores_preserved": true
+}

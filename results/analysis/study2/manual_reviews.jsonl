@@ -1,0 +1,2 @@
+{"id": "85", "waits": 0, "reviewed_score": 0, "reason": "No completed final answer; repetitive geometric reasoning stops mid-sentence. Reference 080."}
+{"id": "76", "waits": 4, "reviewed_score": 0, "reason": "Final box is 156*sqrt(2), which is not the integer reference 468. The invalid-integer flag reflects a wrong answer, not an extraction-only error."}

@@ -1,0 +1,122 @@
+[
+  {
+    "condition": "W2",
+    "n": 30,
+    "median_pp": 0.0,
+    "subset_95_range_pp": [
+      -3.3333333333333335,
+      6.666666666666667
+    ],
+    "positive_fraction": 0.2665,
+    "zero_fraction": 0.563,
+    "negative_fraction": 0.1705
+  },
+  {
+    "condition": "W2",
+    "n": 60,
+    "median_pp": 0.0,
+    "subset_95_range_pp": [
+      -3.3333333333333335,
+      3.3333333333333335
+    ],
+    "positive_fraction": 0.37,
+    "zero_fraction": 0.3995,
+    "negative_fraction": 0.2305
+  },
+  {
+    "condition": "W2",
+    "n": 100,
+    "median_pp": 0.0,
+    "subset_95_range_pp": [
+      -2.0,
+      3.0
+    ],
+    "positive_fraction": 0.465,
+    "zero_fraction": 0.2985,
+    "negative_fraction": 0.2365
+  },
+  {
+    "condition": "W2",
+    "n": 200,
+    "median_pp": 0.5,
+    "subset_95_range_pp": [
+      -1.0,
+      2.0
+    ],
+    "positive_fraction": 0.5845,
+    "zero_fraction": 0.221,
+    "negative_fraction": 0.1945
+  },
+  {
+    "condition": "W2",
+    "n": 500,
+    "median_pp": 0.4,
+    "subset_95_range_pp": [
+      0.4,
+      0.4
+    ],
+    "positive_fraction": 1.0,
+    "zero_fraction": 0.0,
+    "negative_fraction": 0.0
+  },
+  {
+    "condition": "W4",
+    "n": 30,
+    "median_pp": 0.0,
+    "subset_95_range_pp": [
+      -6.666666666666667,
+      3.3333333333333335
+    ],
+    "positive_fraction": 0.1575,
+    "zero_fraction": 0.586,
+    "negative_fraction": 0.2565
+  },
+  {
+    "condition": "W4",
+    "n": 60,
+    "median_pp": 0.0,
+    "subset_95_range_pp": [
+      -3.3333333333333335,
+      3.3333333333333335
+    ],
+    "positive_fraction": 0.2255,
+    "zero_fraction": 0.392,
+    "negative_fraction": 0.3825
+  },
+  {
+    "condition": "W4",
+    "n": 100,
+    "median_pp": 0.0,
+    "subset_95_range_pp": [
+      -3.0,
+      2.0
+    ],
+    "positive_fraction": 0.239,
+    "zero_fraction": 0.3225,
+    "negative_fraction": 0.4385
+  },
+  {
+    "condition": "W4",
+    "n": 200,
+    "median_pp": -0.5,
+    "subset_95_range_pp": [
+      -2.0,
+      1.0
+    ],
+    "positive_fraction": 0.2085,
+    "zero_fraction": 0.216,
+    "negative_fraction": 0.5755
+  },
+  {
+    "condition": "W4",
+    "n": 500,
+    "median_pp": -0.4,
+    "subset_95_range_pp": [
+      -0.4,
+      -0.4
+    ],
+    "positive_fraction": 0.0,
+    "zero_fraction": 0.0,
+    "negative_fraction": 1.0
+  }
+]

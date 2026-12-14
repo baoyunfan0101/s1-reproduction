@@ -1,0 +1,5 @@
+{
+  "model_id": "simplescaling/s1-32B",
+  "model_revision": "569f1b8dc020ebf57c9996462f3b58b1eb8aec8f",
+  "upstream_commit": "77272c6e925d610257a50b520bad15330b513389"
+}

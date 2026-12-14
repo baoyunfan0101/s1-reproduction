@@ -1,0 +1,23 @@
+{
+  "status": "one_technical_failure_retry_cancelled_by_user",
+  "recorded_at_utc": "2026-12-11T18:12:56.929380+00:00",
+  "expected_records": 1000,
+  "saved_records": 999,
+  "complete_pairs": 499,
+  "missing": [
+    {
+      "id": "precalculus:test:339",
+      "waits": 4,
+      "reason": "Pinned upstream BF empty-request exception after reaching length cap",
+      "failed_job": 3175756,
+      "retry_job": 3189653,
+      "retry_state": "CANCELLED by user request before running",
+      "score": null,
+      "analysis_score": 0
+    }
+  ],
+  "original_500_question_manifest_preserved": true,
+  "available_baseline_output_retained": true,
+  "analysis_policy": "Fixed denominator of 500 per condition. The user approved counting the documented technical failure as unsuccessful; keep its baseline response. No generated response was fabricated.",
+  "grading_status": "Completed automatic scoring and documented answer-format/context review in results/analysis/study3."
+}

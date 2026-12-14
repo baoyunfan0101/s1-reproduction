@@ -1,0 +1,67 @@
+{
+  "source": "https://arxiv.org/html/2501.19393v3#S4",
+  "mapping": [
+    {
+      "task": "aime24",
+      "condition_matching_table1": "W4",
+      "paper_counts": [
+        15,
+        17
+      ],
+      "artifact_counts": [
+        15,
+        17
+      ],
+      "counts_match": true,
+      "model_args": "pretrained=qfq/1k_qr_bt_dm_po,tokenizer=Qwen/Qwen2.5-32B-Instruct,dtype=float32,tensor_parallel_size=8",
+      "generation_args": {
+        "max_gen_toks": 32768,
+        "max_tokens_thinking": "auto",
+        "thinking_n_ignore": 4,
+        "thinking_n_ignore_str": "Wait"
+      }
+    },
+    {
+      "task": "math500",
+      "condition_matching_table1": "W2",
+      "paper_counts": [
+        463,
+        465
+      ],
+      "artifact_counts": [
+        463,
+        465
+      ],
+      "counts_match": true,
+      "model_args": "pretrained=qfq/1k_qr_bt_dm_po,tokenizer=Qwen/Qwen2.5-32B-Instruct,dtype=float32,tensor_parallel_size=8",
+      "generation_args": {
+        "max_gen_toks": 32768,
+        "max_tokens_thinking": "auto",
+        "thinking_n_ignore": 2,
+        "thinking_n_ignore_str": "Wait"
+      }
+    },
+    {
+      "task": "gpqa",
+      "condition_matching_table1": "W2",
+      "paper_counts": [
+        112,
+        118
+      ],
+      "artifact_counts": [
+        112,
+        118
+      ],
+      "counts_match": true,
+      "model_args": "pretrained=qfq/1k_qr_bt_dm_po,tokenizer=Qwen/Qwen2.5-32B-Instruct,dtype=float32,tensor_parallel_size=8",
+      "generation_args": {
+        "max_gen_toks": 32768,
+        "max_tokens_thinking": "auto",
+        "thinking_n_ignore": 2,
+        "thinking_n_ignore_str": "Wait"
+      }
+    }
+  ],
+  "finding": "Released B0 scores match Table 1; its BF scores match W4 on AIME24 and W2 on MATH500 and GPQA. A uniform W4 comparison is a distinct analysis.",
+  "checkpoint_identity": "Public artifacts use the historical alias qfq/1k_qr_bt_dm_po; immutable released-checkpoint identity is recorded for the independent local run. Numerical and output agreement are assessed, not a cryptographic identity claim."
+}

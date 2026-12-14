@@ -1,0 +1,42 @@
+{
+  "grader": "math-verify==0.8.0",
+  "generated_responses": 999,
+  "scored_question_conditions": 1000,
+  "questions_per_condition": 500,
+  "technical_failure_policy": "Count the one documented failure as unsuccessful, retaining the baseline response and the fixed 500-question denominator.",
+  "failure_pair": [
+    "precalculus:test:339",
+    4
+  ],
+  "raw_responses_modified": false,
+  "inputs": [
+    {
+      "file": "results/inference/math/shard_0_of_4/predictions.jsonl",
+      "sha256": "fc8f344ef68bffd89a9b7ba822a2fdd4984570b78d5e04924db2cd7926255f83",
+      "records": 250
+    },
+    {
+      "file": "results/inference/math/shard_1_of_4/predictions.jsonl",
+      "sha256": "bcbce33abc434790886bad05980bddbc35b3d5731399ec8ffa831a377b9df89a",
+      "records": 250
+    },
+    {
+      "file": "results/inference/math/shard_2_of_4/predictions.jsonl",
+      "sha256": "7360be389ca7f07c2751f83c692fbce5f48ce53fcca462efd1db7c93a0066381",
+      "records": 249
+    },
+    {
+      "file": "results/inference/math/shard_3_of_4/predictions.jsonl",
+      "sha256": "c7691c2e2d6c304de7bf64a20beab7b2faee32207abbb77babd57d4668ab4161",
+      "records": 250
+    }
+  ],
+  "packages": {
+    "math-verify": "0.8.0",
+    "latex2sympy2_extended": "1.10.2",
+    "antlr4-python3-runtime": "4.13.2",
+    "sympy": "1.14.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1"
+  }
+}

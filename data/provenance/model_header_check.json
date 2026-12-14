@@ -1,0 +1,10 @@
+{
+  "check": "shard presence, file sizes, and safetensors headers; not full payload hashing",
+  "shards": 29,
+  "expected_tensor_bytes": 131055505408,
+  "actual_shard_bytes": 131055593992,
+  "tensor_dtypes": {
+    "F32": 771
+  },
+  "missing": []
+}

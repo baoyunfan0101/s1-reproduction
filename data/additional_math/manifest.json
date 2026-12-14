@@ -1,0 +1,18 @@
+{
+  "status": "frozen_before_inference",
+  "n": 500,
+  "seed": 20261209,
+  "math_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "s1K_revision": "278d72baaa2b887a7e76a70a0ae254a5a45536e4",
+  "eligible_count": 3982,
+  "exclusion_counts": {
+    "published_math500": 500,
+    "requires_figure_handling": 369,
+    "s1K_8_whitespace_token_overlap": 120,
+    "s1K_exact_overlap": 29
+  },
+  "selected_sha256": "33d66e5e7d04af32fe66a0641f6f41ceca49095e06ca31a7c31032ba32f473d7",
+  "strata": "subject and source difficulty level",
+  "screening": "NFKC casefold and whitespace 8-token ngrams, question text only; conservative automatic exclusions",
+  "limitation": "No guarantee against semantic duplication or base pretraining exposure; excludes figure-dependent items"
+}

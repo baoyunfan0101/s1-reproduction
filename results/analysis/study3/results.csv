@@ -1,0 +1,2 @@
+task,condition,n,baseline_correct,treatment_correct,repairs,regressions,delta_pp,mcnemar_p
+additional_math,W4,500,462,457,3,8,-1.0,0.2265625

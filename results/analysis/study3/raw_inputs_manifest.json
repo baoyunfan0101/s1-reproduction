@@ -1,0 +1,18 @@
+[
+  {
+    "file": "results/inference/math/shard_0_of_4/predictions.jsonl",
+    "sha256": "fc8f344ef68bffd89a9b7ba822a2fdd4984570b78d5e04924db2cd7926255f83"
+  },
+  {
+    "file": "results/inference/math/shard_1_of_4/predictions.jsonl",
+    "sha256": "bcbce33abc434790886bad05980bddbc35b3d5731399ec8ffa831a377b9df89a"
+  },
+  {
+    "file": "results/inference/math/shard_2_of_4/predictions.jsonl",
+    "sha256": "7360be389ca7f07c2751f83c692fbce5f48ce53fcca462efd1db7c93a0066381"
+  },
+  {
+    "file": "results/inference/math/shard_3_of_4/predictions.jsonl",
+    "sha256": "c7691c2e2d6c304de7bf64a20beab7b2faee32207abbb77babd57d4668ab4161"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "s1-bf-empty-request-after-length-finish",
+  "status": "confirmed_in_pinned_upstream; GPU repair not validated because user cancelled the queued rerun",
+  "upstream_repository": "https://github.com/simplescaling/s1",
+  "upstream_commit": "77272c6e925d610257a50b520bad15330b513389",
+  "upstream_file": "eval/lm-evaluation-harness/lm_eval/models/vllm_causallms.py",
+  "upstream_adapter_sha256": "97d563d253f010dff3928456cd5b4f0bf8e5b521088b034d8920ebe458fdde98",
+  "upstream_scope": "Confirmed only for the pinned revision, not a claim about the latest upstream version.",
+  "failed_job": 3175756,
+  "question_id": "precalculus:test:339",
+  "condition": "Wait-4",
+  "preserved_records": 249,
+  "exception": "ValueError: please provide at least one prompt",
+  "cause": "The Wait loop removes requests finished by length, but still calls vLLM on the next iteration when no pending requests remain.",
+  "evidence": {
+    "recorded_thinking_generation_lengths": [
+      6777,
+      213,
+      619,
+      25073
+    ],
+    "finish_reasons": [
+      "stop",
+      "stop",
+      "stop",
+      "length"
+    ],
+    "original_loop_reproduces_exception": true,
+    "guarded_loop_passes": true,
+    "normal_path_identical_in_control_test": true
+  },
+  "fix": "Before each continuation call, break if requests_tmp is empty. Apply to the adapter method in the repair process only; upstream files remain unchanged.",
+  "scientific_limits": "An implementation boundary defect, not evidence that BF is ineffective. Preserve length-cap behavior, greedy decoding, token budgets, dtype, seed and model. Record patched output separately in provenance.",
+  "rerun_scope": "Exactly the single missing (question_id, waits=4) pair. Existing 249 output rows are byte-preserved.",
+  "validation": "19 project tests passed on macOS, including original-loop reproduction, exhausted/mixed request handling, normal-path equivalence and source-layout validation.",
+  "retry_job": 3189653,
+  "retry_cancelled_at_utc": "2026-12-11T18:12:56.929380+00:00"
+}
